@@ -88,7 +88,7 @@ def build_phishing() -> EmailMessage:
         auth=(
             "spf=fail smtp.mailfrom=example.net; "
             "dkim=fail header.d=example.net; "
-            "dmarc=fail header.from=bank.example.com"
+            "dmarc=fail header.from=bank.example.com.example.net"
         ),
         headers={
             "Return-Path": "<mailer@bulk.example.com>",
