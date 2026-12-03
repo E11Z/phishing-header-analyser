@@ -8,3 +8,8 @@ venv/
 *.pcap
 *.log
 .DS_Store
+.pytest_cache/
+
+# Sample emails are generated at runtime by make_samples.py, never committed
+samples/
+*.eml
